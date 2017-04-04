@@ -1,0 +1,1 @@
+I am going to create an app which will change wallpaper at time based on images in folders include cloud and local!
